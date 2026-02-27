@@ -1,9 +1,12 @@
 package org.example;
+import service.StudentEnrollment;
 
 public class Main {
     public static void main(String[] args) {
-       Student student = new Student("Jaime",20);
+       StudentEnrollment enrollment = new StudentEnrollment();
 
-        System.out.println(student);
+       StudentEnrollment.addStudent(new Student("Student", 17,"Information Technology"));
+
+      enrollment.displayall();
     }
 }
